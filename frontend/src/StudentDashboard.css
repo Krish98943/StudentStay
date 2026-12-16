@@ -1,0 +1,499 @@
+
+/* Main Dashboard */
+.dashboard {
+  min-height: 100vh;
+  background: #f4f6fb;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+/* Navigation */
+.dashboard-navbar {
+  background: #243b6b;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.dashboard-navbar h2 {
+  margin: 0;
+  font-size: 25px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dashboard-navbar button {
+  background: #ffca45;
+  color: #222;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.dashboard-navbar button:hover {
+  background: #f5b91f;
+}
+
+/* Welcome Section */
+.dashboard-welcome {
+  text-align: center;
+  padding: 45px 20px;
+  background: #e6edff;
+}
+
+.dashboard-welcome h1 {
+  color: #243b6b;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.dashboard-welcome p {
+  color: #555;
+  font-size: 16px;
+}
+
+/* Search Section */
+.dashboard-search {
+  background: white;
+  margin: 30px auto;
+  padding: 25px;
+  width: 85%;
+  max-width: 1000px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.dashboard-search h2 {
+  text-align: center;
+  color: #243b6b;
+  margin-bottom: 20px;
+}
+
+.dashboard-search form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.dashboard-search input,
+.dashboard-search select {
+  flex: 1;
+  min-width: 180px;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.dashboard-search button {
+  padding: 13px 22px;
+  background: #243b6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.dashboard-search button:hover {
+  background: #172b53;
+}
+
+.dashboard-search .clear-button {
+  background: #777;
+}
+
+.dashboard-search .clear-button:hover {
+  background: #555;
+}
+
+/* Dashboard Options */
+.dashboard-options {
+  width: 88%;
+  margin: 35px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.option-card {
+  transition: transform 0.2s ease;
+}
+
+.option-card:hover {
+  transform: translateY(-4px);
+}
+
+.dashboard-card h3 {
+  color: #243b6b;
+  margin-top: 0;
+}
+
+.dashboard-card p {
+  color: #555;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* Available Properties */
+.dashboard-properties {
+  width: 88%;
+  margin: 45px auto;
+}
+
+.dashboard-properties > h2 {
+  color: #243b6b;
+  margin-bottom: 10px;
+}
+
+.property-count {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.status-message {
+  text-align: center;
+  padding: 25px;
+  color: #555;
+}
+
+/* Property Cards */
+.property-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px;
+  margin-top: 20px;
+}
+
+.property-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.property-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.12);
+}
+
+.property-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.property-rent {
+  color: #16834a !important;
+  margin: 18px 0;
+}
+
+.property-rent span {
+  font-size: 13px;
+  color: #777;
+  font-weight: normal;
+}
+
+.details-button {
+  width: 100%;
+  padding: 12px;
+  background: #243b6b;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.details-button:hover {
+  background: #172b53;
+}
+
+/* Empty Properties */
+.empty-properties {
+  text-align: center;
+  background: white;
+  padding: 35px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.empty-properties h3 {
+  color: #243b6b;
+}
+
+.empty-properties button {
+  padding: 10px 20px;
+  background: #243b6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Property Details Popup */
+.property-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.property-modal-content {
+  position: relative;
+  background: white;
+  color: #222;
+  padding: 35px;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 14px;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.property-modal-content h2 {
+  color: #243b6b;
+  margin-bottom: 20px;
+}
+
+.property-modal-content p {
+  margin: 14px 0;
+  line-height: 1.5;
+}
+
+.modal-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.modal-description {
+  background: #f1f4fa;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.modal-description p {
+  overflow-wrap: anywhere;
+}
+
+.close-button {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.modal-close-button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #243b6b;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.modal-close-button:hover {
+  background: #172b53;
+}
+
+/* Footer */
+.dashboard-footer {
+  background: #243b6b;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 50px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+  .dashboard-navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar-right {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 25px;
+  }
+
+  .dashboard-search {
+    width: 90%;
+  }
+
+  .dashboard-search form {
+    flex-direction: column;
+  }
+
+  .dashboard-search input,
+  .dashboard-search select,
+  .dashboard-search button {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .dashboard-options,
+  .dashboard-properties {
+    width: 90%;
+  }
+
+  .property-modal-content {
+    padding: 25px 20px;
+  }
+}
+/* My Enquiries */
+
+.enquiry-card {
+  border-left: 5px solid #243b6b;
+}
+
+.enquiry-card h3 {
+  color: #243b6b;
+}
+
+.enquiry-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.enquiry-status.pending {
+  background: #fff1c7;
+  color: #946200;
+}
+
+.enquiry-status.accepted {
+  background: #d5f5df;
+  color: #16733a;
+}
+
+.enquiry-status.rejected {
+  background: #ffe0e0;
+  color: #b42318;
+}
+
+/* Save Property Button */
+.save-property-button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.save-property-button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Remove Saved Button */
+.remove-saved-button {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.remove-saved-button:hover {
+  background-color: #b91c1c;
+}
+
+/* Save Message */
+.save-message {
+  text-align: center;
+  font-weight: bold;
+  margin: 15px auto;
+  color: #15803d;
+}
+
+/* Send Enquiry Button */
+.send-enquiry-button {
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+.send-enquiry-button:hover {
+  background-color: #15803d;
+}
+
+.send-enquiry-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Enquiry Form */
+.enquiry-label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.enquiry-textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+.enquiry-character-count {
+  text-align: right;
+  font-size: 12px;
+  color: #666;
+}
+
+.enquiry-feedback {
+  text-align: center;
+  font-weight: bold;
+  color: #15803d;
+  margin: 12px 0;
+}
+
+

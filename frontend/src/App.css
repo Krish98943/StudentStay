@@ -1,0 +1,103 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+}
+
+.navbar h2 {
+  color: #2563eb;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+}
+
+button {
+  padding: 11px 20px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.register {
+  background: #16a34a;
+}
+
+.hero {
+  background: #eaf1ff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  color: #1e40af;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.search-box input,
+.search-box select {
+  padding: 14px;
+  width: 230px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.about {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.about h2 {
+  margin-bottom: 20px;
+  color: #1e40af;
+}
+
+.about p {
+  max-width: 650px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+footer {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+

@@ -1,0 +1,21 @@
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+Backend/demo/target/
+*.class
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
