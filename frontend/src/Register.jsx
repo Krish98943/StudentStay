@@ -35,7 +35,7 @@ function Register({ onBack }) {
     try {
       // Send registration data to Spring Boot backend
       const response = await fetch(
-        'http://localhost:8080/api/users/register',
+        'https://studentstay-hext.onrender.com/api/users/register',
         {
           method: 'POST',
           headers: {

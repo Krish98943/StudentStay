@@ -39,7 +39,7 @@ function StudentDashboard({ user, onLogout }) {
       setLoading(true);
 
       const response = await fetch(
-        'http://localhost:8080/api/properties/all'
+        'https://studentstay-hext.onrender.com/api/properties/all'
       );
 
       if (!response.ok) {
@@ -62,7 +62,7 @@ function StudentDashboard({ user, onLogout }) {
       setEnquiryError('');
 
       const response = await fetch(
-        `http://localhost:8080/api/enquiries/student/${user.id}`
+        `https://studentstay-hext.onrender.com/api/enquiries/student/${user.id}`
       );
 
       if (!response.ok) {
@@ -85,7 +85,7 @@ function StudentDashboard({ user, onLogout }) {
       setSavedError('');
 
       const response = await fetch(
-        `http://localhost:8080/api/saved-properties/student/${user.id}`
+        `https://studentstay-hext.onrender.com/api/saved-properties/student/${user.id}`
       );
 
       if (!response.ok) {
@@ -107,7 +107,7 @@ function StudentDashboard({ user, onLogout }) {
       setSaveMessage('');
 
       const response = await fetch(
-        `http://localhost:8080/api/saved-properties/add?studentId=${user.id}&propertyId=${propertyId}`,
+        `https://studentstay-hext.onrender.com/api/saved-properties/add?studentId=${user.id}&propertyId=${propertyId}`,
         {
           method: 'POST'
         }
@@ -132,7 +132,7 @@ function StudentDashboard({ user, onLogout }) {
       setSaveMessage('');
 
       const response = await fetch(
-        `http://localhost:8080/api/saved-properties/remove?studentId=${user.id}&propertyId=${propertyId}`,
+        `https://studentstay-hext.onrender.com/api/saved-properties/remove?studentId=${user.id}&propertyId=${propertyId}`,
         {
           method: 'DELETE'
         }
@@ -172,7 +172,7 @@ function StudentDashboard({ user, onLogout }) {
       setEnquiryFeedback('');
 
       const response = await fetch(
-        `http://localhost:8080/api/enquiries/send?studentId=${user.id}&propertyId=${enquiryProperty.id}`,
+        `https://studentstay-hext.onrender.com/api/enquiries/send?studentId=${user.id}&propertyId=${enquiryProperty.id}`,
         {
           method: 'POST',
           headers: {

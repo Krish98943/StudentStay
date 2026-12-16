@@ -23,7 +23,7 @@ function OwnerDashboard({ user, onLogout }) {
   async function fetchProperties() {
     try {
       const response = await fetch(
-        `http://localhost:8080/api/properties/owner/${user.id}`
+        `https://studentstay-hext.onrender.com/api/properties/owner/${user.id}`
       );
 
       if (!response.ok) {
@@ -44,7 +44,7 @@ function OwnerDashboard({ user, onLogout }) {
       setEnquiryLoading(true);
 
       const response = await fetch(
-        `http://localhost:8080/api/enquiries/owner/${user.id}`
+        `https://studentstay-hext.onrender.com/api/enquiries/owner/${user.id}`
       );
 
       if (!response.ok) {
@@ -84,7 +84,7 @@ function OwnerDashboard({ user, onLogout }) {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/api/properties/add?ownerId=${user.id}`,
+        `https://studentstay-hext.onrender.com/api/properties/add?ownerId=${user.id}`,
         {
           method: 'POST',
           headers: {
@@ -133,7 +133,7 @@ function OwnerDashboard({ user, onLogout }) {
   async function updateEnquiryStatus(enquiryId, status) {
     try {
       const response = await fetch(
-        `http://localhost:8080/api/enquiries/${enquiryId}/status?ownerId=${user.id}&status=${status}`,
+        `https://studentstay-hext.onrender.com/api/enquiries/${enquiryId}/status?ownerId=${user.id}&status=${status}`,
         {
           method: 'PUT'
         }
