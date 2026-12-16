@@ -14,7 +14,7 @@ import java.util.stream.Collectors;
 
 @RestController
 @RequestMapping("/api/enquiries")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "https://studentstay-frontend.onrender.com")
 public class EnquiryController {
 
     private final EnquiryService enquiryService;

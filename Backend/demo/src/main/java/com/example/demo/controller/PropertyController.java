@@ -14,7 +14,7 @@ import java.util.stream.Collectors;
 
 @RestController
 @RequestMapping("/api/properties")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "https://studentstay-frontend.onrender.com")
 public class PropertyController {
 
     private final PropertyService propertyService;

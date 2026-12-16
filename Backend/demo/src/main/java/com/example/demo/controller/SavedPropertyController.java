@@ -12,7 +12,7 @@ import java.util.HashMap;
 
 @RestController
 @RequestMapping("/api/saved-properties")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "https://studentstay-frontend.onrender.com")
 public class SavedPropertyController {
 
     private final SavedPropertyService savedPropertyService;
